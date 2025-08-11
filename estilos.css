@@ -1,0 +1,49 @@
+/* Estilos para el cuerpo de la página *//* Estilos para las líneas horizontales */
+hr {
+    border: 1px solid #555;
+    margin: 40px 0;
+}
+
+/* Estilos para las preguntas frecuentes (FAQ) */
+dt {
+    font-weight: bold;
+    color: #e0e0e0; /* Color un poco más claro para las preguntas */
+    margin-top: 15px;
+}
+
+dd {
+    margin-left: 20px;
+    line-height: 1.4;
+}
+
+/* Estilos para la línea de tiempo */
+ul {
+    list-style-type: disc; /* Un punto al inicio de cada elemento */
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Estilos para la galería de fotos (si decides usar imágenes) */
+.galeria {
+    display: flex; /* Esto hace que las imágenes se coloquen una al lado de la otra */
+    justify-content: space-around; /* Distribuye el espacio uniformemente entre las imágenes */
+    flex-wrap: wrap; /* Permite que las imágenes salten a una nueva línea si no hay espacio */
+    gap: 15px; /* Espacio entre las imágenes */
+    margin-top: 20px;
+}
+
+.imagen-galeria {
+    max-width: 30%; /* Cada imagen ocupará un máximo del 30% del ancho */
+    height: auto;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.imagen-galeria:hover {
+    transform: scale(1.05); /* Efecto de agrandamiento al pasar el mouse */
+}
+    
